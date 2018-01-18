@@ -6,7 +6,8 @@ set-location '<ENTER PATH HERE>'
 $host.ui.RawUI.WindowTitle = "PowershellNerd"
 Get-Module -listavailable | Import-Module
 #Import-Module activedirectory
-Add-PSSnapin VMware.VimAutomation.Core
+#Install-Module -Name AWSPowerShell
+#Add-PSSnapin VMware.VimAutomation.Core
 $psise.CurrentPowerShellTab.Files.Add("\\<SERVER OR DFS PATH>\dfs\AA\Home\<USERNAME>\My Documents\Powershell\scripts\Quick Reference.ps1")
 connect-viserver -menu
 Enter-PSSession -ComputerName <NAME> -Credential:'DOMAIN\USER'
